@@ -1,0 +1,42 @@
+# ── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Environment / Secrets  ←  NEVER COMMIT THESE ─────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+!.env.example
+
+# ── Sensitive config that may contain credentials ─────────────────────────────
+config/secrets.js
+config/keys.js
+
+# ── JWT / Crypto key files ────────────────────────────────────────────────────
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── Test coverage ─────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ── Build ────────────────────────────────────────────────────────────────────
+dist/
+
+# ── Runtime / Temp ───────────────────────────────────────────────────────────
+*.tmp
+*.temp
+.pid
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
